@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T21:20:44.641300Z",
+  "generated_at": "2026-12-17T21:59:05.240335Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
       "story_id": "story_d02eeb275abe",
-      "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "title": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "primary_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "source": "Hugging Face Blog",
@@ -13,19 +13,24 @@
       "sources": [
         {
           "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+          "title": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_zh": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能",
           "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "summary": null,
-          "recommend_reason_zh": null,
+          "summary": "A Blog post by Ai2 on Hugging Face\nA Blog post by Ai2 on Hugging Face\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I ",
+          "recommend_reason_zh": "Ai2 讲述把 Molmo 3 的 attention-based pointing 与 segmentation heads 移植进 vLLM，因后者流水线不支持这些新增依赖，作者用 <|PATCH_591|> 等假 token 偷带 location ID 等 hack 打通流程。",
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T19:24:18Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Ai2's Molmo 3 uses attention-based pointing and segmentation heads, and porting them to vLLM required hacks like <|PATCH_591|> fake tokens to smuggle location IDs because vLLM's pipeline lacks support for the new dependencies."
+          }
         }
       ],
       "source_count": 1,
@@ -35,32 +40,37 @@
       "items": [
         {
           "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-          "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+          "title": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_zh": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能",
           "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "summary": null,
-          "recommend_reason_zh": null,
+          "summary": "A Blog post by Ai2 on Hugging Face\nA Blog post by Ai2 on Hugging Face\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I ",
+          "recommend_reason_zh": "Ai2 讲述把 Molmo 3 的 attention-based pointing 与 segmentation heads 移植进 vLLM，因后者流水线不支持这些新增依赖，作者用 <|PATCH_591|> 等假 token 偷带 location ID 等 hack 打通流程。",
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T19:24:18Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Ai2's Molmo 3 uses attention-based pointing and segmentation heads, and porting them to vLLM required hacks like <|PATCH_591|> fake tokens to smuggle location IDs because vLLM's pipeline lacks support for the new dependencies."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.863,
-      "importance": 0.863,
-      "importance_score": 0.863,
+      "score": 0.8614,
+      "importance": 0.8614,
+      "importance_score": 0.8614,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.9724,
+        "recency": 0.9634,
         "story_heat": 0.0
       },
       "category": "official",
@@ -73,46 +83,58 @@
       "latest_at": "2026-12-17T19:24:18Z",
       "primary_item": {
         "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-        "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+        "title": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title_zh": "为 Molmo 3 的 vLLM 加入分割与无文本指向功能",
         "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
         "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "summary": null,
-        "recommend_reason_zh": null,
+        "summary": "A Blog post by Ai2 on Hugging Face\nA Blog post by Ai2 on Hugging Face\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I ",
+        "recommend_reason_zh": "Ai2 讲述把 Molmo 3 的 attention-based pointing 与 segmentation heads 移植进 vLLM，因后者流水线不支持这些新增依赖，作者用 <|PATCH_591|> 等假 token 偷带 location ID 等 hack 打通流程。",
         "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "Ai2's Molmo 3 uses attention-based pointing and segmentation heads, and porting them to vLLM required hacks like <|PATCH_591|> fake tokens to smuggle location IDs because vLLM's pipeline lacks support for the new dependencies."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 72,
+      "persona_review": "跑 Molmo 3 的可以直接拿到分割和指向输出，vLLM 侧改动已合，不做多模态的略过。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "story_id": "story_f2227a9044d3",
+      "title": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
+          "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nThe GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nDecember 17, 2026 • 1 minute read\nThe GitHub MCP server now includes a list_code_quality_findings tool",
+          "recommend_reason_zh": "GitHub MCP server新增list_code_quality_findings工具，AI agents无需先查编号即可检索并分诊仓库代码质量发现。",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The GitHub MCP server's new list_code_quality_findings tool lets AI agents search and triage a repository's GitHub Code Quality findings directly, removing the need to look up finding numbers beforehand."
+          }
         }
       ],
       "source_count": 1,
@@ -121,33 +143,38 @@
       ],
       "items": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
+          "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nThe GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nDecember 17, 2026 • 1 minute read\nThe GitHub MCP server now includes a list_code_quality_findings tool",
+          "recommend_reason_zh": "GitHub MCP server新增list_code_quality_findings工具，AI agents无需先查编号即可检索并分诊仓库代码质量发现。",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The GitHub MCP server's new list_code_quality_findings tool lets AI agents search and triage a repository's GitHub Code Quality findings directly, removing the need to look up finding numbers beforehand."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8489,
-      "importance": 0.8489,
-      "importance_score": 0.8489,
+      "score": 0.8511,
+      "importance": 0.8511,
+      "importance_score": 0.8511,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9495,
+        "ai_relevance": 0.91,
+        "recency": 0.9951,
         "story_heat": 0.0
       },
       "category": "official",
@@ -156,25 +183,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T17:45:23Z",
-      "latest_at": "2026-12-17T17:45:23Z",
+      "earliest_at": "2026-12-17T21:38:38Z",
+      "latest_at": "2026-12-17T21:38:38Z",
       "primary_item": {
-        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-        "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-        "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
-        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+        "title": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项 / List GitHub Code Quality findings with the GitHub MCP server",
+        "title_zh": "用 GitHub MCP server 列出 GitHub Code Quality 的发现项",
+        "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+        "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
+        "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nThe GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nDecember 17, 2026 • 1 minute read\nThe GitHub MCP server now includes a list_code_quality_findings tool",
+        "recommend_reason_zh": "GitHub MCP server新增list_code_quality_findings工具，AI agents无需先查编号即可检索并分诊仓库代码质量发现。",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "The GitHub MCP server's new list_code_quality_findings tool lets AI agents search and triage a repository's GitHub Code Quality findings directly, removing the need to look up finding numbers beforehand."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 80,
+      "persona_review": "接了 GitHub MCP 的 agent 可直接拉代码质量发现项，自动化修 lint 有现成接口。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -192,14 +226,19 @@
           "title_en": "Global post-election report",
           "title_original": "Global post-election report",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "OpenAI发布2026年全球选举报告，称ChatGPT自两年前选民投票以来新增约10亿周活跃用户，其搜索提升了投票与登记信息准确性，同时遏制AI滥用、保护选举系统。",
           "url": "https://openai.com/index/global-post-election-report",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "OpenAI's 2026 global election report says ChatGPT added about 1 billion weekly active users since voters went to the polls two years ago, with search improving voting and registration accuracy as OpenAI curbs AI misuse and protects election systems."
+          }
         }
       ],
       "source_count": 1,
@@ -214,27 +253,32 @@
           "title_en": "Global post-election report",
           "title_original": "Global post-election report",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "OpenAI发布2026年全球选举报告，称ChatGPT自两年前选民投票以来新增约10亿周活跃用户，其搜索提升了投票与登记信息准确性，同时遏制AI滥用、保护选举系统。",
           "url": "https://openai.com/index/global-post-election-report",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "OpenAI's 2026 global election report says ChatGPT added about 1 billion weekly active users since voters went to the polls two years ago, with search improving voting and registration accuracy as OpenAI curbs AI misuse and protects election systems."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8411,
-      "importance": 0.8411,
-      "importance_score": 0.8411,
+      "score": 0.8395,
+      "importance": 0.8395,
+      "importance_score": 0.8395,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9392,
+        "recency": 0.9305,
         "story_heat": 0.0
       },
       "category": "official",
@@ -252,16 +296,23 @@
         "title_en": "Global post-election report",
         "title_original": "Global post-election report",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "OpenAI发布2026年全球选举报告，称ChatGPT自两年前选民投票以来新增约10亿周活跃用户，其搜索提升了投票与登记信息准确性，同时遏制AI滥用、保护选举系统。",
         "url": "https://openai.com/index/global-post-election-report",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "OpenAI's 2026 global election report says ChatGPT added about 1 billion weekly active users since voters went to the polls two years ago, with search improving voting and registration accuracy as OpenAI curbs AI misuse and protects election systems."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 22,
+      "persona_review": "选举相关的政策汇报，不涉及模型、API 或价格，对写代码的人没有可执行信息。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -279,14 +330,19 @@
           "title_en": "Introducing EmbeddingGemma for Biomedicine",
           "title_original": "Introducing EmbeddingGemma for Biomedicine",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "EmbeddingGemma for Biomedicine统一医学影像、临床文本与单细胞嵌入，在33项基准中32项领先，支持768维截断至256维、存储最多降3倍。",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "EmbeddingGemma for Biomedicine is an open embedding model unifying medical imaging, clinical text and single-cell data, leading 32 of 33 benchmarks while supporting 768-to-256-dimension truncation that cuts storage up to 3x."
+          }
         }
       ],
       "source_count": 1,
@@ -301,27 +357,32 @@
           "title_en": "Introducing EmbeddingGemma for Biomedicine",
           "title_original": "Introducing EmbeddingGemma for Biomedicine",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "EmbeddingGemma for Biomedicine统一医学影像、临床文本与单细胞嵌入，在33项基准中32项领先，支持768维截断至256维、存储最多降3倍。",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "EmbeddingGemma for Biomedicine is an open embedding model unifying medical imaging, clinical text and single-cell data, leading 32 of 33 benchmarks while supporting 768-to-256-dimension truncation that cuts storage up to 3x."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8331,
-      "importance": 0.8331,
-      "importance_score": 0.8331,
+      "score": 0.8315,
+      "importance": 0.8315,
+      "importance_score": 0.8315,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9392,
+        "recency": 0.9305,
         "story_heat": 0.0
       },
       "category": "official",
@@ -339,16 +400,23 @@
         "title_en": "Introducing EmbeddingGemma for Biomedicine",
         "title_original": "Introducing EmbeddingGemma for Biomedicine",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "EmbeddingGemma for Biomedicine统一医学影像、临床文本与单细胞嵌入，在33项基准中32项领先，支持768维截断至256维、存储最多降3倍。",
         "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
         "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "EmbeddingGemma for Biomedicine is an open embedding model unifying medical imaging, clinical text and single-cell data, leading 32 of 33 benchmarks while supporting 768-to-256-dimension truncation that cuts storage up to 3x."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 82,
+      "persona_review": "生物医学 RAG 建索引可以直接换，Google 开源权重能本地跑，比通用 embedding 更准。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -366,14 +434,19 @@
           "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
           "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:52:43Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
+          }
         }
       ],
       "source_count": 1,
@@ -388,27 +461,32 @@
           "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
           "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:52:43Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8512,
-      "importance": 0.8512,
-      "importance_score": 0.8512,
+      "score": 0.8496,
+      "importance": 0.8496,
+      "importance_score": 0.8496,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9512,
+        "recency": 0.9424,
         "story_heat": 0.0
       },
       "category": "official",
@@ -426,41 +504,53 @@
         "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
         "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
         "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
         "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 70,
+      "persona_review": "开源权重可直接拉，搭配前沿模型的增广方案，先跑个 demo 看增益再决定接不接。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
-      "story_id": "story_c8477fc54656",
-      "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "story_id": "story_214b1e9ba7cf",
+      "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-          "title_zh": "重新运行检查并管理拉取请求中的评论",
-          "title_en": "Rerun checks and manage reviews from pull request Overview",
-          "title_original": "Rerun checks and manage reviews from pull request Overview",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
           "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T20:17:50Z",
+          "published_at": "2026-12-17T17:45:23Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
+          }
         }
       ],
       "source_count": 1,
@@ -469,33 +559,38 @@
       ],
       "items": [
         {
-          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-          "title_zh": "重新运行检查并管理拉取请求中的评论",
-          "title_en": "Rerun checks and manage reviews from pull request Overview",
-          "title_original": "Rerun checks and manage reviews from pull request Overview",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
           "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T20:17:50Z",
+          "published_at": "2026-12-17T17:45:23Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8413,
-      "importance": 0.8413,
-      "importance_score": 0.8413,
+      "score": 0.8473,
+      "importance": 0.8473,
+      "importance_score": 0.8473,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.985,
+        "ai_relevance": 0.94,
+        "recency": 0.9408,
         "story_heat": 0.0
       },
       "category": "official",
@@ -504,25 +599,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T20:17:50Z",
-      "latest_at": "2026-12-17T20:17:50Z",
+      "earliest_at": "2026-12-17T17:45:23Z",
+      "latest_at": "2026-12-17T17:45:23Z",
       "primary_item": {
-        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-        "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-        "title_zh": "重新运行检查并管理拉取请求中的评论",
-        "title_en": "Rerun checks and manage reviews from pull request Overview",
-        "title_original": "Rerun checks and manage reviews from pull request Overview",
+        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+        "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+        "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
+        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
         "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+        "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 80,
+      "persona_review": "配置一次即可跨云端同步，多机协作直接省掉重复设置。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -540,14 +642,19 @@
           "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "title_original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Google Finance 应用今日全球上线 iOS，继今年早些时候登陆 Android 后，支持实时追踪投资组合与 AI 即时洞察。",
           "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Google Finance launched globally on iOS on Dec. 17, 2026, after Android earlier this year, adding real-time portfolio tracking and instant AI insights."
+          }
         }
       ],
       "source_count": 1,
@@ -562,27 +669,32 @@
           "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "title_original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Google Finance 应用今日全球上线 iOS，继今年早些时候登陆 Android 后，支持实时追踪投资组合与 AI 即时洞察。",
           "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T17:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Google Finance launched globally on iOS on Dec. 17, 2026, after Android earlier this year, adding real-time portfolio tracking and instant AI insights."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8331,
-      "importance": 0.8331,
-      "importance_score": 0.8331,
+      "score": 0.8315,
+      "importance": 0.8315,
+      "importance_score": 0.8315,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9392,
+        "recency": 0.9305,
         "story_heat": 0.0
       },
       "category": "official",
@@ -600,16 +712,127 @@
         "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
         "title_original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "Google Finance 应用今日全球上线 iOS，继今年早些时候登陆 Android 后，支持实时追踪投资组合与 AI 即时洞察。",
         "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
         "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "Google Finance launched globally on iOS on Dec. 17, 2026, after Android earlier this year, adding real-time portfolio tracking and instant AI insights."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 24,
+      "persona_review": "面向散户的看盘 App，非开发者工具，除非做金融客户端抄 UI，否则不用管。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
+      }
+    },
+    {
+      "story_id": "story_c8477fc54656",
+      "title": "在 Pull Request Overview 中重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "在 Pull Request Overview 中重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "在 Pull Request Overview 中重新运行检查并管理评审",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
+          "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nDecember 17, 2026 • 2 minutes read\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page .\nYou can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a",
+          "recommend_reason_zh": "GitHub 新版 pull request Overview 页面支持有写权限者无需打开详情页即可重跑失败的 GitHub Actions 检查，也可在 Comments 审核卡片中填写理由 Dismiss review，现向 Free、Team 和 Enterprise 计划公开预览。",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T20:17:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub's new pull request Overview page lets write-access users rerun failed GitHub Actions checks without opening the details page and dismiss reviews with a reason in the Comments card, now in public preview for Free, Team and Enterprise."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "在 Pull Request Overview 中重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "在 Pull Request Overview 中重新运行检查并管理评审",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
+          "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nDecember 17, 2026 • 2 minutes read\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page .\nYou can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a",
+          "recommend_reason_zh": "GitHub 新版 pull request Overview 页面支持有写权限者无需打开详情页即可重跑失败的 GitHub Actions 检查，也可在 Comments 审核卡片中填写理由 Dismiss review，现向 Free、Team 和 Enterprise 计划公开预览。",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T20:17:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub's new pull request Overview page lets write-access users rerun failed GitHub Actions checks without opening the details page and dismiss reviews with a reason in the Comments card, now in public preview for Free, Team and Enterprise."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8397,
+      "importance": 0.8397,
+      "importance_score": 0.8397,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9759,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T20:17:50Z",
+      "latest_at": "2026-12-17T20:17:50Z",
+      "primary_item": {
+        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+        "title": "在 Pull Request Overview 中重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+        "title_zh": "在 Pull Request Overview 中重新运行检查并管理评审",
+        "title_en": "Rerun checks and manage reviews from pull request Overview",
+        "title_original": "Rerun checks and manage reviews from pull request Overview",
+        "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nDecember 17, 2026 • 2 minutes read\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page .\nYou can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a",
+        "recommend_reason_zh": "GitHub 新版 pull request Overview 页面支持有写权限者无需打开详情页即可重跑失败的 GitHub Actions 检查，也可在 Comments 审核卡片中填写理由 Dismiss review，现向 Free、Team 和 Enterprise 计划公开预览。",
+        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "GitHub's new pull request Overview page lets write-access users rerun failed GitHub Actions checks without opening the details page and dismiss reviews with a reason in the Comments card, now in public preview for Free, Team and Enterprise."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 72,
+      "persona_review": "PR 页能直接重跑 CI、管理评审，省掉来回跳 tab，团队今天就能试。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -627,14 +850,19 @@
           "title_en": "PerfectTed is making AI everyone’s advantage",
           "title_original": "PerfectTed is making AI everyone’s advantage",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "PerfectTed用ChatGPT、Codex和OpenAI API把营销活动从数月压缩到数周，自动化为活动团队省回约600小时，2026年累计84,000+次交互，支撑其2027年1月美国全国超市与咖啡馆上线。",
           "url": "https://openai.com/business/customer-stories/perfectted",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch."
+          }
         }
       ],
       "source_count": 1,
@@ -649,27 +877,32 @@
           "title_en": "PerfectTed is making AI everyone’s advantage",
           "title_original": "PerfectTed is making AI everyone’s advantage",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "PerfectTed用ChatGPT、Codex和OpenAI API把营销活动从数月压缩到数周，自动化为活动团队省回约600小时，2026年累计84,000+次交互，支撑其2027年1月美国全国超市与咖啡馆上线。",
           "url": "https://openai.com/business/customer-stories/perfectted",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8043,
-      "importance": 0.8043,
-      "importance_score": 0.8043,
+      "score": 0.803,
+      "importance": 0.803,
+      "importance_score": 0.803,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7347,
+        "recency": 0.728,
         "story_heat": 0.0
       },
       "category": "official",
@@ -687,103 +920,23 @@
         "title_en": "PerfectTed is making AI everyone’s advantage",
         "title_original": "PerfectTed is making AI everyone’s advantage",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "PerfectTed用ChatGPT、Codex和OpenAI API把营销活动从数月压缩到数周，自动化为活动团队省回约600小时，2026年累计84,000+次交互，支撑其2027年1月美国全国超市与咖啡馆上线。",
         "url": "https://openai.com/business/customer-stories/perfectted",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 24,
+      "persona_review": "OpenAI 的客户案例软文，没有新工具新价格，看完不会让你多写一行代码。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
-      }
-    },
-    {
-      "story_id": "story_1e65795ca4b3",
-      "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8325,
-      "importance": 0.8325,
-      "importance_score": 0.8325,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9362,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T16:46:51Z",
-      "latest_at": "2026-12-17T16:46:51Z",
-      "primary_item": {
-        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-        "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-        "title_zh": "秘密风险评估如今显示企业存在公开泄露",
-        "title_en": "Secret risk assessments now show enterprise public leaks",
-        "title_original": "Secret risk assessments now show enterprise public leaks",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -801,14 +954,19 @@
           "title_en": "What artists taught us about creative tools in 2026",
           "title_original": "What artists taught us about creative tools in 2026",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "文章以Liz Garbus和Darren Aronofsky的短片Love, Rendered为例，讲Google DeepMind用图像修复、姿态控制和video-to-video工具逐帧重建Burt与Ethelle Shatz 70年前的相遇，并总结Veo等工具2026年的4点启示。",
           "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T14:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Liz Garbus and Darren Aronofsky's short Love, Rendered used Google DeepMind image restoration, pose control and video-to-video tools to rebuild Burt and Ethelle Shatz's meeting 70 years ago frame by frame, anchoring four 2026 lessons from Veo."
+          }
         }
       ],
       "source_count": 1,
@@ -823,27 +981,32 @@
           "title_en": "What artists taught us about creative tools in 2026",
           "title_original": "What artists taught us about creative tools in 2026",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "文章以Liz Garbus和Darren Aronofsky的短片Love, Rendered为例，讲Google DeepMind用图像修复、姿态控制和video-to-video工具逐帧重建Burt与Ethelle Shatz 70年前的相遇，并总结Veo等工具2026年的4点启示。",
           "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T14:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Liz Garbus and Darren Aronofsky's short Love, Rendered used Google DeepMind image restoration, pose control and video-to-video tools to rebuild Burt and Ethelle Shatz's meeting 70 years ago frame by frame, anchoring four 2026 lessons from Veo."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8259,
-      "importance": 0.8259,
-      "importance_score": 0.8259,
+      "score": 0.8244,
+      "importance": 0.8244,
+      "importance_score": 0.8244,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8994,
+        "recency": 0.8911,
         "story_heat": 0.0
       },
       "category": "official",
@@ -861,16 +1024,23 @@
         "title_en": "What artists taught us about creative tools in 2026",
         "title_original": "What artists taught us about creative tools in 2026",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "文章以Liz Garbus和Darren Aronofsky的短片Love, Rendered为例，讲Google DeepMind用图像修复、姿态控制和video-to-video工具逐帧重建Burt与Ethelle Shatz 70年前的相遇，并总结Veo等工具2026年的4点启示。",
         "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
         "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "Liz Garbus and Darren Aronofsky's short Love, Rendered used Google DeepMind image restoration, pose control and video-to-video tools to rebuild Burt and Ethelle Shatz's meeting 70 years ago frame by frame, anchoring four 2026 lessons from Veo."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 22,
+      "persona_review": "谷歌的年度心得文,没有新工具或接口,看完还是不知道明天该改哪行代码。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -888,14 +1058,19 @@
           "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
           "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Third-Party AI Evaluator Rolodex收录72家评估机构，31家有发布前或嵌入式访问记录，并揭示访问集中于美英。",
           "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK."
+          }
         }
       ],
       "source_count": 1,
@@ -910,27 +1085,32 @@
           "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
           "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Third-Party AI Evaluator Rolodex收录72家评估机构，31家有发布前或嵌入式访问记录，并揭示访问集中于美英。",
           "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8223,
-      "importance": 0.8223,
-      "importance_score": 0.8223,
+      "score": 0.821,
+      "importance": 0.821,
+      "importance_score": 0.821,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.7347,
+        "recency": 0.728,
         "story_heat": 0.0
       },
       "category": "official",
@@ -948,16 +1128,23 @@
         "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
         "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "Third-Party AI Evaluator Rolodex收录72家评估机构，31家有发布前或嵌入式访问记录，并揭示访问集中于美英。",
         "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
         "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 48,
+      "persona_review": "评测生态地图，读一遍能理清该选哪个 benchmark，但没有可上手的新东西。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -975,14 +1162,19 @@
           "title_en": null,
           "title_original": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Anthropic 12 月 17 日推出“Signing in with Claude”，首批支持 22 款插件，仍在测试且仅限注册登录，不处理支付授权。",
           "url": "https://www.aibase.com/news/32963",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T11:40:44.546638Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "Anthropic launches \"Sign in with Claude\": log in to third-party apps with your Claude account, with 22 plugins supported at launch",
+            "summary": null,
+            "reason": "Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization."
+          }
         }
       ],
       "source_count": 1,
@@ -997,27 +1189,32 @@
           "title_en": null,
           "title_original": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Anthropic 12 月 17 日推出“Signing in with Claude”，首批支持 22 款插件，仍在测试且仅限注册登录，不处理支付授权。",
           "url": "https://www.aibase.com/news/32963",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T11:40:44.546638Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "Anthropic launches \"Sign in with Claude\": log in to third-party apps with your Claude account, with 22 plugins supported at launch",
+            "summary": null,
+            "reason": "Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7427,
+      "importance": 0.7427,
+      "importance_score": 0.7427,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 0.8617,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1033,41 +1230,53 @@
         "title_en": null,
         "title_original": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "Anthropic 12 月 17 日推出“Signing in with Claude”，首批支持 22 款插件，仍在测试且仅限注册登录，不处理支付授权。",
         "url": "https://www.aibase.com/news/32963",
         "source": "AIbase",
-        "source_name": "AIbase"
+        "source_name": "AIbase",
+        "en": {
+          "title": "Anthropic launches \"Sign in with Claude\": log in to third-party apps with your Claude account, with 22 plugins supported at launch",
+          "summary": null,
+          "reason": "Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 70,
+      "persona_review": "要做 Claude 插件或集成的，现在就接登录入口；不做的先不用管。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
-      "story_id": "story_f9a38e10a1b1",
-      "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "story_id": "story_1e65795ca4b3",
+      "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
+          "title_en": "Secret risk assessments now show enterprise public leaks",
+          "title_original": "Secret risk assessments now show enterprise public leaks",
           "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z",
+          "published_at": "2026-12-17T16:46:51Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+          }
         }
       ],
       "source_count": 1,
@@ -1076,33 +1285,38 @@
       ],
       "items": [
         {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
+          "title_en": "Secret risk assessments now show enterprise public leaks",
+          "title_original": "Secret risk assessments now show enterprise public leaks",
           "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z",
+          "published_at": "2026-12-17T16:46:51Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8315,
-      "importance": 0.8315,
-      "importance_score": 0.8315,
+      "score": 0.831,
+      "importance": 0.831,
+      "importance_score": 0.831,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9303,
+        "recency": 0.9276,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1111,25 +1325,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:20:31Z",
-      "latest_at": "2026-12-17T16:20:31Z",
+      "earliest_at": "2026-12-17T16:46:51Z",
+      "latest_at": "2026-12-17T16:46:51Z",
       "primary_item": {
-        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-        "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-        "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
-        "title_en": "GitHub Code Quality checks billing before you enable it",
-        "title_original": "GitHub Code Quality checks billing before you enable it",
+        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+        "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+        "title_zh": "秘密风险评估如今显示企业存在公开泄露",
+        "title_en": "Secret risk assessments now show enterprise public leaks",
+        "title_original": "Secret risk assessments now show enterprise public leaks",
         "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+        "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
+        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 68,
+      "persona_review": "企业版管理员可据此排查公开仓库里的泄露密钥，安全团队值得开一下。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -1147,14 +1368,19 @@
           "title_en": "SmolSwarm: learning to collaborate through self-distillation",
           "title_original": "SmolSwarm: learning to collaborate through self-distillation",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "这篇内容开源 SmolSwarm 完整配方：用模型自身成功协作样本自蒸馏微调 Qwen3.5-9B，并在最多16个agent的两个数学基准上检验协作的token效率。",
           "url": "https://huggingface.co/blog/smolswarm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens."
+          }
         }
       ],
       "source_count": 1,
@@ -1169,27 +1395,32 @@
           "title_en": "SmolSwarm: learning to collaborate through self-distillation",
           "title_original": "SmolSwarm: learning to collaborate through self-distillation",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "这篇内容开源 SmolSwarm 完整配方：用模型自身成功协作样本自蒸馏微调 Qwen3.5-9B，并在最多16个agent的两个数学基准上检验协作的token效率。",
           "url": "https://huggingface.co/blog/smolswarm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-17T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8123,
-      "importance": 0.8123,
-      "importance_score": 0.8123,
+      "score": 0.811,
+      "importance": 0.811,
+      "importance_score": 0.811,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7347,
+        "recency": 0.728,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1207,16 +1438,23 @@
         "title_en": "SmolSwarm: learning to collaborate through self-distillation",
         "title_original": "SmolSwarm: learning to collaborate through self-distillation",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "这篇内容开源 SmolSwarm 完整配方：用模型自身成功协作样本自蒸馏微调 Qwen3.5-9B，并在最多16个agent的两个数学基准上检验协作的token效率。",
         "url": "https://huggingface.co/blog/smolswarm",
         "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 72,
+      "persona_review": "HF 的小模型协作自蒸馏方案，看有没有放出权重和训练脚本，有就值得抄来试多智能体。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -1234,14 +1472,19 @@
           "title_en": null,
           "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "HappyWan上线一周驱动Alibaba MaaS ARR突破300亿元、提前3个月完成财年目标，视频模型日收入涨250%；它单次可生成45秒含对话与背景音乐视频，API每秒0.3元。",
           "url": "https://www.aibase.com/news/32964",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T11:40:44.546638Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early",
+            "summary": null,
+            "reason": "HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second."
+          }
         }
       ],
       "source_count": 1,
@@ -1256,27 +1499,32 @@
           "title_en": null,
           "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "HappyWan上线一周驱动Alibaba MaaS ARR突破300亿元、提前3个月完成财年目标，视频模型日收入涨250%；它单次可生成45秒含对话与背景音乐视频，API每秒0.3元。",
           "url": "https://www.aibase.com/news/32964",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T11:40:44.546638Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early",
+            "summary": null,
+            "reason": "HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7427,
+      "importance": 0.7427,
+      "importance_score": 0.7427,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 0.8617,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1292,41 +1540,53 @@
         "title_en": null,
         "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "HappyWan上线一周驱动Alibaba MaaS ARR突破300亿元、提前3个月完成财年目标，视频模型日收入涨250%；它单次可生成45秒含对话与背景音乐视频，API每秒0.3元。",
         "url": "https://www.aibase.com/news/32964",
         "source": "AIbase",
-        "source_name": "AIbase"
+        "source_name": "AIbase",
+        "en": {
+          "title": "HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early",
+          "summary": null,
+          "reason": "HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 35,
+      "persona_review": "ARR数字是给股东看的，API价格和配额都没变，你今天不用做任何事。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
-      "story_id": "story_63214b8ee2bd",
-      "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "story_id": "story_f9a38e10a1b1",
+      "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-          "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
-          "title_en": "GitHub Copilot is now generally available in Xcode",
-          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+          "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
+          "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
+          "title_en": "GitHub Code Quality checks billing before you enable it",
+          "title_original": "GitHub Code Quality checks billing before you enable it",
           "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "recommend_reason_zh": "GitHub Team 和 Enterprise Cloud 的组织启用 Code Quality 前须先配置账单，而 GitHub Free 会跳过私有或内部仓库的 CodeQL 扫描，需升级付费计划或公开仓库才恢复。",
+          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z",
+          "published_at": "2026-12-17T16:20:31Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public."
+          }
         }
       ],
       "source_count": 1,
@@ -1335,33 +1595,38 @@
       ],
       "items": [
         {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-          "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
-          "title_en": "GitHub Copilot is now generally available in Xcode",
-          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+          "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
+          "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
+          "title_en": "GitHub Code Quality checks billing before you enable it",
+          "title_original": "GitHub Code Quality checks billing before you enable it",
           "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "recommend_reason_zh": "GitHub Team 和 Enterprise Cloud 的组织启用 Code Quality 前须先配置账单，而 GitHub Free 会跳过私有或内部仓库的 CodeQL 扫描，需升级付费计划或公开仓库才恢复。",
+          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z",
+          "published_at": "2026-12-17T16:20:31Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8065,
-      "importance": 0.8065,
-      "importance_score": 0.8065,
+      "score": 0.8299,
+      "importance": 0.8299,
+      "importance_score": 0.8299,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7472,
+        "ai_relevance": 0.87,
+        "recency": 0.9217,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1370,25 +1635,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T01:09:56Z",
-      "latest_at": "2026-12-17T01:09:56Z",
+      "earliest_at": "2026-12-17T16:20:31Z",
+      "latest_at": "2026-12-17T16:20:31Z",
       "primary_item": {
-        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-        "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-        "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
-        "title_en": "GitHub Copilot is now generally available in Xcode",
-        "title_original": "GitHub Copilot is now generally available in Xcode",
+        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+        "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
+        "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
+        "title_en": "GitHub Code Quality checks billing before you enable it",
+        "title_original": "GitHub Code Quality checks billing before you enable it",
         "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+        "recommend_reason_zh": "GitHub Team 和 Enterprise Cloud 的组织启用 Code Quality 前须先配置账单，而 GitHub Free 会跳过私有或内部仓库的 CodeQL 扫描，需升级付费计划或公开仓库才恢复。",
+        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 55,
+      "persona_review": "先绑付费才能开，说明这是计费功能——别随手点启用，先算清账单。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -1406,14 +1678,19 @@
           "title_en": null,
           "title_original": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "12月17日火山引擎全量上线Volcano Managed Agents，已服务超10000家客户，某基金客户接入后问答准确率超95%、端到端延迟降30.4%。",
           "url": "https://www.aibase.com/news/32962",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T11:40:44.546638Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.",
+            "summary": null,
+            "reason": "Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&A accuracy and 30.4% lower end-to-end latency."
+          }
         }
       ],
       "source_count": 1,
@@ -1428,27 +1705,32 @@
           "title_en": null,
           "title_original": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "12月17日火山引擎全量上线Volcano Managed Agents，已服务超10000家客户，某基金客户接入后问答准确率超95%、端到端延迟降30.4%。",
           "url": "https://www.aibase.com/news/32962",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T11:40:44.546638Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.",
+            "summary": null,
+            "reason": "Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&A accuracy and 30.4% lower end-to-end latency."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7427,
+      "importance": 0.7427,
+      "importance_score": 0.7427,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 0.8617,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1464,16 +1746,127 @@
         "title_en": null,
         "title_original": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "12月17日火山引擎全量上线Volcano Managed Agents，已服务超10000家客户，某基金客户接入后问答准确率超95%、端到端延迟降30.4%。",
         "url": "https://www.aibase.com/news/32962",
         "source": "AIbase",
-        "source_name": "AIbase"
+        "source_name": "AIbase",
+        "en": {
+          "title": "Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.",
+          "summary": null,
+          "reason": "Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&A accuracy and 30.4% lower end-to-end latency."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 84,
+      "persona_review": "托管 Agent API 全量上线，省掉自建编排层，可先拿小项目试接入对比现有方案。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
+      }
+    },
+    {
+      "story_id": "story_63214b8ee2bd",
+      "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+          "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
+          "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
+          "title_en": "GitHub Copilot is now generally available in Xcode",
+          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "summary": null,
+          "recommend_reason_zh": "Xcode 27.3 中，GitHub Copilot 可直接接入内置编码助手，无需 beta 版，支持全部 Copilot 套餐，并带来跨文件修改等 agentic 能力。",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T01:09:56Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+          "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
+          "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
+          "title_en": "GitHub Copilot is now generally available in Xcode",
+          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "summary": null,
+          "recommend_reason_zh": "Xcode 27.3 中，GitHub Copilot 可直接接入内置编码助手，无需 beta 版，支持全部 Copilot 套餐，并带来跨文件修改等 agentic 能力。",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T01:09:56Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8053,
+      "importance": 0.8053,
+      "importance_score": 0.8053,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7403,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T01:09:56Z",
+      "latest_at": "2026-12-17T01:09:56Z",
+      "primary_item": {
+        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+        "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
+        "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
+        "title_en": "GitHub Copilot is now generally available in Xcode",
+        "title_original": "GitHub Copilot is now generally available in Xcode",
+        "summary": null,
+        "recommend_reason_zh": "Xcode 27.3 中，GitHub Copilot 可直接接入内置编码助手，无需 beta 版，支持全部 Copilot 套餐，并带来跨文件修改等 agentic 能力。",
+        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 86,
+      "persona_review": "写 Swift 的今天就能用，省掉切编辑器的来回，Xcode 里直接补全和改代码。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -1491,14 +1884,19 @@
           "title_en": null,
           "title_original": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Alibaba Cloud 宣布 HappyWan 上线 4K 与 4K HDR 模式，支持 4:4:4 采样与 10-bit 色深，原生 4K 输出减少渐变色带、保留高光暗部层次。",
           "url": "https://www.aibase.com/news/32958",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T07:21:39.484733Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth",
+            "summary": null,
+            "reason": "Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail."
+          }
         }
       ],
       "source_count": 1,
@@ -1513,27 +1911,32 @@
           "title_en": null,
           "title_original": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Alibaba Cloud 宣布 HappyWan 上线 4K 与 4K HDR 模式，支持 4:4:4 采样与 10-bit 色深，原生 4K 输出减少渐变色带、保留高光暗部层次。",
           "url": "https://www.aibase.com/news/32958",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T07:21:39.484733Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth",
+            "summary": null,
+            "reason": "Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7347,
-      "importance": 0.7347,
-      "importance_score": 0.7347,
+      "score": 0.7333,
+      "importance": 0.7333,
+      "importance_score": 0.7333,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8171,
+        "recency": 0.8096,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1549,103 +1952,23 @@
         "title_en": null,
         "title_original": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "Alibaba Cloud 宣布 HappyWan 上线 4K 与 4K HDR 模式，支持 4:4:4 采样与 10-bit 色深，原生 4K 输出减少渐变色带、保留高光暗部层次。",
         "url": "https://www.aibase.com/news/32958",
         "source": "AIbase",
-        "source_name": "AIbase"
+        "source_name": "AIbase",
+        "en": {
+          "title": "HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth",
+          "summary": null,
+          "reason": "Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 66,
+      "persona_review": "做视频后期抠像调色的可直接用，4:4:4和10bit省了返工；纯文本生成用户暂时用不上。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
-      }
-    },
-    {
-      "story_id": "story_d68d3308efd3",
-      "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-          "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_zh": "GitHub CLI：新登录默认使用会过期的 Token",
-          "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T21:58:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-          "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_zh": "GitHub CLI：新登录默认使用会过期的 Token",
-          "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T21:58:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7924,
-      "importance": 0.7924,
-      "importance_score": 0.7924,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7136,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T21:58:26Z",
-      "latest_at": "2026-12-16T21:58:26Z",
-      "primary_item": {
-        "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-        "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-        "title_zh": "GitHub CLI：新登录默认使用会过期的 Token",
-        "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
-        "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     },
     {
@@ -1663,14 +1986,19 @@
           "title_en": null,
           "title_original": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Meta发布Muse Video 2与Muse Image 2，前者可生成4至30秒720p同步音频视频，在三项Arena视频榜居首，并支持自然语言编辑视频。",
           "url": "https://www.aibase.com/news/32959",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T07:21:39.484733Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks",
+            "summary": null,
+            "reason": "Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release."
+          }
         }
       ],
       "source_count": 1,
@@ -1685,27 +2013,32 @@
           "title_en": null,
           "title_original": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
           "summary": null,
-          "recommend_reason_zh": null,
+          "recommend_reason_zh": "Meta发布Muse Video 2与Muse Image 2，前者可生成4至30秒720p同步音频视频，在三项Arena视频榜居首，并支持自然语言编辑视频。",
           "url": "https://www.aibase.com/news/32959",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-17T07:21:39.484733Z",
           "updated_at": null,
-          "recency_basis": null
+          "recency_basis": null,
+          "en": {
+            "title": "Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks",
+            "summary": null,
+            "reason": "Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release."
+          }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7347,
-      "importance": 0.7347,
-      "importance_score": 0.7347,
+      "score": 0.7333,
+      "importance": 0.7333,
+      "importance_score": 0.7333,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8171,
+        "recency": 0.8096,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1721,16 +2054,23 @@
         "title_en": null,
         "title_original": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
         "summary": null,
-        "recommend_reason_zh": null,
+        "recommend_reason_zh": "Meta发布Muse Video 2与Muse Image 2，前者可生成4至30秒720p同步音频视频，在三项Arena视频榜居首，并支持自然语言编辑视频。",
         "url": "https://www.aibase.com/news/32959",
         "source": "AIbase",
-        "source_name": "AIbase"
+        "source_name": "AIbase",
+        "en": {
+          "title": "Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks",
+          "summary": null,
+          "reason": "Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release."
+        }
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 73,
+      "persona_review": "30秒音画同步算能用的一档，先确认 Meta 是否开放 API；不给接口就只是刷榜。",
       "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T21:24:50.786654Z"
+        "mode": "llm",
+        "model": "deepseek-flash",
+        "scored_at": "2026-12-17T22:14:18.822289Z"
       }
     }
   ]

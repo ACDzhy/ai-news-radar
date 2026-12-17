@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:24:28.235722Z",
+  "generated_at": "2026-12-17T22:02:54.589600Z",
   "date": "2026-12-18",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-17T21:20:44.641300Z"
+      "observed_at": "2026-12-17T21:59:05.240335Z"
     },
     {
-      "id": "project_087d9dbf30f8",
-      "project_name": "Vocci",
-      "url": "https://www.producthunt.com/products/vocci",
-      "summary": "Turn conversations into tasks for Claude or Codex",
+      "id": "project_51955a69b5a3",
+      "project_name": "Gemini Live 1 & Gemini Live Duplex 1",
+      "url": "https://www.producthunt.com/products/google",
+      "summary": "Real-time AI that sees, listens and speaks simultaneously",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "Vocci 能把对话内容直接转成任务交给 Claude 或 Codex，省去手动整理，适合想把聊天快速变成可执行待办的人体验。",
-      "recommend_reason_en": "Vocci turns conversations into tasks for Claude or Codex, making it worth opening to see how it can capture action items from dialogue.",
-      "published_at": "2026-12-16T03:22:52Z",
-      "updated_at": "2026-12-17T21:17:37Z",
+      "recommend_reason_zh": "Gemini Live 1 & Gemini Live Duplex 1 让 AI 同时看、听、说，实时互动，值得打开体验。",
+      "recommend_reason_en": "Gemini Live 1 & Gemini Live Duplex 1 offers real-time AI that sees, listens and speaks simultaneously, making it worth opening to explore how one system can handle live seeing, listening and speaking together.",
+      "published_at": "2026-12-17T07:15:33Z",
+      "updated_at": "2026-12-17T21:10:35Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-17T21:24:18.530846Z"
+      "observed_at": "2026-12-17T22:02:45.505781Z"
     },
     {
       "id": "project_dd219ead6163",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-17T21:20:44.641300Z"
+      "observed_at": "2026-12-17T21:59:05.240335Z"
     },
     {
-      "id": "project_eb66c34e41d9",
-      "project_name": "Gemini Decision 2",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "summary": "Faster multimodal decisions, tied #1 on AA Decision Index",
+      "id": "project_4ca2cabbe579",
+      "project_name": "Clueso AI",
+      "url": "https://www.producthunt.com/products/clueso",
+      "summary": "Edit any video by chatting",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Faster multimodal decisions, tied #1 on AA Decision Index」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Faster multimodal decisions, tied #1 on AA Decision Index\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-16T12:45:34Z",
-      "updated_at": "2026-12-17T21:10:34Z",
+      "recommend_reason_zh": "Clueso AI 支持通过聊天来编辑任何视频，把编辑需求直接说成指令，适合想用对话方式处理视频的人打开体验。",
+      "recommend_reason_en": "Clueso AI lets you edit any video by chatting, which is worth opening to explore a conversational approach to video editing.",
+      "published_at": "2026-12-16T14:23:43Z",
+      "updated_at": "2026-12-17T21:58:35Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-17T21:24:18.530846Z"
+      "observed_at": "2026-12-17T22:02:45.505781Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 93,
+      "duration_ms": 254,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 49,
-      "duration_ms": 150,
+      "duration_ms": 116,
       "error": null
     }
   ]

@@ -715,6 +715,10 @@
     "at": "2026-11-28T21:44:24.970772Z",
     "text": ""
   },
+  "en1|summary|6360f3157d60cd5ec7128418fae84292d3beece7": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Even while answering a question, the new model can continuously process the user's voice, camera feed, and information from a shared screen.\nEven while answering a question, the new model can continuously process the user's voice, camera feed, and information from a shared screen.\nWord count: 3,842 words\nReading time: about 13 minutes\nGemini Live Duplex 1 is Google's first full-duplex real-time speech model, supporting speaking, listening, and seeing simultaneously; Gemini Live 1 focuses on multilingual, high-concurrency commercial scenarios and is already integrated into the Gemini mobile app. The two take divergent technical paths: the former prioritizes natural interaction, while the latter emphasizes closing the loop on tasks.\nFull-duplex breakthrough: real-time processing of speech, vision, and screen input with no need to pause and wait\nCommercial-ready design: 70+ languages, 2,000+ voices, strong tool calling, and long-horizon conversation support\nClear divergence of paths: natural interaction and reliable task execution cannot yet be unified in a single model\nSuitable for speech AI architects, intelligent customer service system engineers, and multimodal product leads\nIn the early hours of December 17, Beijing time, Google DeepMind officially released two real-time speech models, Gemini Live 1 and Gemini Live Duplex 1.\nThe most closely watched is Gemini Live Duplex 1, Google's first full-duplex (Full Dupl"
+  },
   "en1|summary|63c5f8225b902912e5b66bb1673b23161877a94a": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Microsoft has announced the general availability of Azure HorizonDB, a managed PostgreSQL-compatible database built on a compute-storage separation architecture that can run vector search, hybrid search, and model calls directly inside the database engine.\n\nAzure HorizonDB is now generally available. Microsoft's managed PostgreSQL-compatible database uses a compute-storage separation architecture and natively supports vector search and hybrid retrieval. Its \"database as the log\" design decouples WAL writes from data page reconstruction, significantly cutting write latency and checkpoint overhead. It is available in 13 regions across three continents, supports database sizes up to 128 TB, and offers enterprise-grade security.\n\nHorizonDB delivers OLTP performance up to 8x that of self-managed PostgreSQL;\nits read-write separation architecture supports 1 write node plus 15 read nodes sharing a single copy;\nlocal NVMe caching (32 GB per vCore) and sub-millisecond commit latency work together to optimize hot data access.\n\nIntended for cloud database architects and PostgreSQL operations engineers."
@@ -2010,6 +2014,10 @@
   "en1|title|0c27ea45ea56309d777847f631e8f237289b1a48": {
     "at": "2026-11-27T05:03:06.675947Z",
     "text": "Siri 18 months late, Apple hits regulatory crosshairs in South Korea: iPhone 16 ads misled consumers"
+  },
+  "en1|title|0d03034646c08cf437cc7811b309cad049870938": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Mistral 5 Nano and Flash"
   },
   "en1|title|0d4a1ac5faea88fc3bffe5f8b948091eaadf237d": {
     "at": "2026-12-16T08:04:29.701895Z",
@@ -3330,6 +3338,10 @@
   "en1|title|4e481059b4de6c3833d7fb7afe3229bbf0fb47c9": {
     "at": "2026-12-15T08:39:40.377069Z",
     "text": "Google launches new Gemini Agent product to take on Instinct and Muse, and upgrades Gemini Live"
+  },
+  "en1|title|4eceff9a2adcacadefcff4b202bfcd576dcdb455": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "🔥🔥What happens when an Agent execution gets interrupted? You need to master LangGraph's persistence, interrupt recovery, and streaming output"
   },
   "en1|title|4f8699815030eb1d56c30f5df6914f99bf610b97": {
     "at": "2026-11-28T21:44:24.970772Z",
@@ -6871,6 +6883,10 @@
     "at": "2026-11-29T21:47:41.824670Z",
     "text": "Accel- and Salesforce Ventures-backed Indian startup Rocket, once seen as a rival to Lovable and Replit, is shutting down after investors canceled a planned funding round, leaving it with only months of runway."
   },
+  "en2|reason|085f8b85d0ec6213f0d7c98bfbd852421b829697": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Torch-TensorRT-RTX runs FP8 FLUX 3.30x faster than PyTorch eager on the RTX PRO 6000 Blackwell and cuts memory use by about a quarter, covering how to reduce diffusion model latency on RTX GPUs."
+  },
   "en2|reason|08834b96c9fb909ea5a01872192734114a571c7a": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "Access to Otari by Mozilla AI halts at a CAPTCHA security verification prompt, leaving no actual content about the models and tools the headline promises."
@@ -6974,6 +6990,10 @@
   "en2|reason|0b3df3bb42cccabfc74a5ec3cf53242185defffa": {
     "at": "2026-11-29T10:20:53.604989Z",
     "text": "The Situational Awareness letter’s conclusions are fairly extreme, but its input variables and near-term trends deserve attention because AI progress is accelerating at a crazy pace, including the prospect of models becoming better AI researchers than any person."
+  },
+  "en2|reason|0b4f95a5240039df1651c07fdea90d4cef6c2752": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Venture capital's top-down push into industrial hardware favors high-visibility projects like rockets and nuclear reactors, while Autofac's bet is whether automating small pipes can turn an unglamorous niche into a big business."
   },
   "en2|reason|0b73310572febebe892e58e08f9d2c4783e551f9": {
     "at": "2026-12-11T08:32:39.011849Z",
@@ -7267,6 +7287,10 @@
     "at": "2026-11-28T10:24:13.550040Z",
     "text": "Tallhorn is a native MongoDB client listed on Product Hunt whose AI agents ask for confirmation before writing, aimed at developers who want to keep agents from modifying databases without approval."
   },
+  "en2|reason|11fc60bff612cefd1b73d1f92927b3a48c163fb3": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Long-running physical AI simulation agents, which can work for hours or days on tasks like a warehouse packing cell, are shown being controlled via OpenShell sandbox permissions and traced with NVIDIA NeMo Relay, with Isaac Sim validating OpenUSD layouts."
+  },
   "en2|reason|1206123d7621d698a5b1f792acd7ad8c80ce91f7": {
     "at": "2026-12-02T14:26:57.101870Z",
     "text": "Only the headline survives: withvibe promises self-hosted AI development environments that an entire team can join, while the body is blocked by a security verification page and carries no substantive detail."
@@ -7515,6 +7539,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "GitHub Copilot gains 17 more connectors—GitHub-verified MCP servers in public preview—joining more than 30 existing services and enabling tasks such as managing Azure DevOps work items or debugging Cypress Cloud test failures."
   },
+  "en2|reason|1805d3de08b431e1fbf2ffefd3dd75a05f592f67": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "openai/codex, the terminal coding agent, has pushed release 0.179.0-alpha.5.2, but the GitHub page failed to load, leaving only repeated reload error prompts and no visible release notes or update details."
+  },
   "en2|reason|181e0c2193b0ece1cd6f9702e6ee285135b86e89": {
     "at": "2026-11-28T10:24:13.550040Z",
     "text": "American Express warned customers that AI agents signing in with their credentials may lose access, while Walmart welcomes such bots but other platforms impose blocks, as commenters debate whether letting a bot buy a TV or find a laptop is convenience or absurdity."
@@ -7522,6 +7550,10 @@
   "en2|reason|18461e6767c4da9e6ea5b9c1605cc89fe0783106": {
     "at": "2026-12-17T15:08:59.953809Z",
     "text": "Signal president Meredith Whittaker warns AI agents able to read credit cards, email and Signal messages are dissolving system-app boundaries, leaving private messaging possibly unable to offer meaningful privacy within one to two years, alongside post-quantum encryption efforts."
+  },
+  "en2|reason|1850814c6876fd0de6e3eaf5f8e88f2c9e949b8b": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Anthropic's Quick Write lets Mac, Windows and Linux users dictate into almost any app via keyboard shortcut, with AI cleanup and dictation expanded from 23 to 60 languages, alongside live phone translation and a voice mode."
   },
   "en2|reason|186ac79e202dc0d346c511c515afe0875db094de": {
     "at": "2026-12-09T02:38:40.748138Z",
@@ -8038,6 +8070,10 @@
   "en2|reason|26c57759823d30004d792f2091856d5c9563cb0a": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "Alibaba's Qoder launched QBot, a 24/7 online AI team that executes tasks in the cloud so work continues after a computer is shut down, with subscribers receiving 1,000 QBot-exclusive Credits."
+  },
+  "en2|reason|26d58fd5209e492698c2d0909f26c0d801384d44": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Allstate has blamed suspected AI-powered cyberattacks for weeks of IT disruption hitting customer service and new business, while a Microsoft IIS vulnerability exploited in intrusions has affected roughly 80 US agencies including NASA and the Justice Department."
   },
   "en2|reason|26dea6a1d611b7672ac6c8b4e58f27d03f82f288": {
     "at": "2026-12-08T08:12:01.540028Z",
@@ -8951,6 +8987,10 @@
     "at": "2026-12-17T03:15:01.204471Z",
     "text": "Asking Meta's Muse a single question about buying a cat produced a podcast, a poll and a cost calculator, while a trial of Nous Research's Hermes frames the race to control increasingly proactive AI agents."
   },
+  "en2|reason|3f13b1d7c5ae67a01d8c575e5dd0948443b568d2": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Fine-tuning the 8B NVIDIA Nemotron 3.5 Decision model with LoRA or full fine-tuning for one epoch on 35-class financial event labels lifts accuracy from 54.9% to above 91%."
+  },
   "en2|reason|3f43a7aaf500a120a2a9e49d848cccab81a53082": {
     "at": "2026-12-15T08:39:40.377069Z",
     "text": "AIsphere's PixVerse V7 opens a beta mode for up to 60 seconds of continuous audio-video generation with 0.1-second timestamp control, producing 30-second 480P video in about 100 seconds at roughly 75% lower cost."
@@ -9086,6 +9126,10 @@
   "en2|reason|42ae371c4a403661ea382499a3cb558f8e3b4b9f": {
     "at": "2026-12-17T07:21:39.484733Z",
     "text": "Radical Health offers cancer patients anywhere in the US an expert opinion on treatment from the world’s top oncologists plus 24/7 nursing support, and founder and CEO Simone Korsgaard Jensen explains building it with Claude."
+  },
+  "en2|reason|42cd5bab5b0f1d43b8647995daff35aeb13bb8e5": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "MIT’s Michiel Bakker and Joshua Yang propose Automated Auditing, embedding trusted AI agents inside OpenAI and Anthropic to check frontier models comply without exposing trade secrets, backed by cryptographic verification."
   },
   "en2|reason|42e4b15625e30ecd542422cb0950484f57b7abe7": {
     "at": "2026-11-27T09:43:22.077978Z",
@@ -9283,6 +9327,10 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Zhang Chaoyang said at Sohu Video’s 2026 Follow Feed Gala that large AI models improve math and physics research efficiency but require steep compute, energy and data-center spending with unproven returns, while Follow Feed centers on real people behind accounts."
   },
+  "en2|reason|485348035577b521b387d37ee195ebcce2043984": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Ai2's Molmo 3 uses attention-based pointing and segmentation heads, and porting them to vLLM required hacks like <|PATCH_591|> fake tokens to smuggle location IDs because vLLM's pipeline lacks support for the new dependencies."
+  },
   "en2|reason|4887dd6787f75a65eb5c1ccc6956c1204198f381": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "In testing Google's Nano Banana 3 in Flow at 2K with hard and 4x extra thorough settings generating four images per run, the author moved a lamp into a hand, changed lighting dynamically and built a font from one handwritten A."
@@ -9315,6 +9363,10 @@
     "at": "2026-11-27T05:03:06.675947Z",
     "text": "Google DeepMind lets AI agents control part of its compute to run experiments for upcoming Gemini models, while Koray Kavukcuoglu says their internal chains of thought stay untrained for review and AGI is measured by everyday user trust, not benchmarks."
   },
+  "en2|reason|490632a6cf8a7e93305ab5f9ed035d483b5ba4da": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Lisa Chen, whose clients include Google, Meta, SpaceX and Netflix employees, pays $200 a month for Claude and has it generate a two-minute sole-to-sole exercise, as some therapists argue guided AI can help couples work through conflicts."
+  },
   "en2|reason|492def9361c60379bc8949458cb00b6d08df7a1a": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Pure safe Rust code bypassed the compiler’s borrow checker and accessed freed memory, a bug dormant for 7 years, while Anthropic reports Claude found dozens of type-safety issues in the Rust compiler and over 100 soundness defects in the Linux eBPF verifier, challenging “language as safety."
@@ -9322,6 +9374,10 @@
   "en2|reason|498d0666327d75cf08c1cf5ff6d29852b0c0b264": {
     "at": "2026-11-29T03:44:48.354559Z",
     "text": "Java code reviews juggle dozens of checkpoints—thread safety, SQL injection, cache penetration, idempotency—and Claude Code's Skill mechanism packages such expertise into reusable skill certificates that auto-load on demand and explains SKILL.md's three-level progressive loading."
+  },
+  "en2|reason|49c2f83dee603779ee956eed911f0409caff9921": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "google-gemini/gemini-cli shipped v0.75.0-preview.1, a patch-only preview in which @gemini-cli-robot cherry-picked commit 34a994f onto the v0.75.0-preview.0-pr-30864 branch via PR #30907."
   },
   "en2|reason|49d40f067e1e7b9049b0a0cec96adb0fde6ce365": {
     "at": "2026-12-17T19:00:08.314322Z",
@@ -9558,6 +9614,10 @@
   "en2|reason|4feb5fb4371d6443f1c415efd123b2e4df263b99": {
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "Muse, which already connects to dozens of business apps including Shopify and Slack, is adding integrations with Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+  },
+  "en2|reason|4ffdc6d1bde9fc9e23b2b97821c363c8159c4d80": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "A 23-year-old Nigerian nursing student runs an X account with over 30,000 followers, using Grok to generate fake celebrity gossip images and relying on outraged replies for algorithmic reach, as WIRED interviews two students behind such accounts."
   },
   "en2|reason|5005a8a0cb1683d45154e8a5276c7ed79f64ac3c": {
     "at": "2026-12-05T04:22:04.592326Z",
@@ -10035,6 +10095,10 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "An 800-character system prompt fills just 2% of a 30,000-token context, and 90% of a 120,000-character tool return can be template noise, which is why four-layer context separation and budget isolation matter for reliable LLM Agents."
   },
+  "en2|reason|5d5d1c5b81872b3a3824698391ca31dfd2f6034c": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "The GitHub MCP server's new list_code_quality_findings tool lets AI agents search and triage a repository's GitHub Code Quality findings directly, removing the need to look up finding numbers beforehand."
+  },
   "en2|reason|5d61339f1d7ea32edf97c4d32b5207540dd8364d": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "GPTZero told Bloomberg that fully AI-generated LinkedIn posts rose from 30% in March to 42% in July and remained at 41% in October, even after LinkedIn pledged to crack down on AI slop."
@@ -10223,6 +10287,10 @@
     "at": "2026-12-16T12:29:16.729441Z",
     "text": "Nvidia has shipped its first open weight decision model, directly challenging Jev, showing the chip giant's employees keep shipping products even as its CEO's fall from grace dominates outside discussion."
   },
+  "en2|reason|629734f0cc7b9b71facf520021cc32d585987fc5": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "gemini-cli v0.74.1 arrives via PR #30908, where @gemini-cli-robot cherry-picks commit 34a994f onto release/v0.74.0-pr-30864 to patch v0.74.0, with the full changelog covering v0.74.0 to v0.74.1."
+  },
   "en2|reason|62b9a271d7c0d9def06f014251aaa224f7ec4c2b": {
     "at": "2026-12-16T15:58:31.836373Z",
     "text": "Adobe is adding a setting that lets Photoshop and Lightroom users disable generative AI features such as Generative Fill, responding to photographers' complaints about AI editing tools and image authenticity concerns."
@@ -10310,6 +10378,10 @@
   "en2|reason|64a0131e61d8dfa8d8ed60899f87073fb05df1e1": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "A engineering student who uses AI more than 4 hours daily distills half a year of trial and error into 5 counterintuitive pitfalls, starting with why hoarding dozens of \"999-yuan\" universal prompt templates fails and \"plain language plus context\" works better."
+  },
+  "en2|reason|64a30f74d92683545b6b87dd33a08aa7ddee4b67": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "As Washington weighs a soft nationalization of AI, researchers seeking top security clearances must tell federal investigators about their sex lives and drug use, while Uncanny Valley also covers G20 AI anxiety and Howard Lutnick’s Senate hearing."
   },
   "en2|reason|64b7e22e60e1694e1034f5fdf3a9a010038dfaac": {
     "at": "2026-12-11T16:28:43.145900Z",
@@ -11719,6 +11791,10 @@
     "at": "2026-12-17T15:08:59.953809Z",
     "text": "A purchase order waits three days for approval while the supplier changes its price, the case Kiran Prakash uses to explain durable execution, which BestBlogs.dev Issue #121 pairs with OpenAI Codex and Anthropic agent-memory work on resuming long-running tasks."
   },
+  "en2|reason|8a81e6cdbae8af5ccd61fe02c1fe109a4d278bb6": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Anthropic is offering up to $100 million for scientists to test hundreds of biology conjectures generated by Claude, having already used \"genome gazing\" to analyze a 64,000-letter DNA sequence, though critics question AI setting research priorities."
+  },
   "en2|reason|8aa85ce1c71df9c97efa9b08f2bd4f703bc65dba": {
     "at": "2026-12-17T11:40:44.546638Z",
     "text": "Snowflake, Canva and OpenAI revenue leaders at Expedition 2026 day two detail seven sessions on moving AI from pilot to daily sales through team organization, customer-data definitions, Snowflake Raven and Canva holdout experiments."
@@ -12023,6 +12099,10 @@
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "Cohere’s 2-billion-parameter Transcribe 2, released alongside Transcribe 2 Nano as an open-weight ASR model, reports a 4.39% word error rate and ranks first among open models on Hugging Face’s Open ASR Leaderboard for English and multilingual tracks."
   },
+  "en2|reason|9387d92b829c5080ed5252f7fe532eb8880be7eb": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "gemini-cli's nightly v0.76.0-nightly.20261217.g34a994f4e fixes older tool response collapsing to be idempotent and batch-gated (#30597 by @whosedream) and scopes CI linter caches by runtime while ignoring .gemini-linters."
+  },
   "en2|reason|93bf003f5ed37cbba1ede033afb998c1adc36f70": {
     "at": "2026-12-15T20:22:44.282353Z",
     "text": "Google, Google DeepMind and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity workflows and surveyed 1,600-plus scientists, finding nearly 80% save eight hours weekly, documenting how researchers use AI to save time and answer new questions."
@@ -12159,6 +12239,10 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Asked when AI will begin recursive self-improvement, the page offers no answer: it serves only a CAPTCHA security check demanding visitors confirm they are not a bot."
   },
+  "en2|reason|972b571d4cba66615a004d1f7a32438f8961d60f": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "OpenAI's codex repository lists release 0.179.0 for its terminal-run coding agent, but the page body failed to load repeatedly, so the specific update details must be checked elsewhere."
+  },
   "en2|reason|974f0fb9851e6b7484c4b0e9ac50aeecd3fb98d6": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Character.AI has collected data on 190 million users since 2021, and a bankruptcy court-appointed privacy watchdog estimates more than 100 million of them may be under 18, per Dietrich Knauth's Reuters report."
@@ -12270,6 +12354,10 @@
   "en2|reason|9a5b8669dc9d57ad1ab708f9dcdb8976eee29823": {
     "at": "2026-11-30T09:55:26.538367Z",
     "text": "Chinese models held seven of OpenRouter’s top 10 API-call rankings for Nov 23–29, totaling 165.94 trillion tokens, while DeepSeek’s 100 trillion weekly tokens marked a sixth straight week at No. 1."
+  },
+  "en2|reason|9a68b114ee187e81742ec55994072f5304a01670": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "NVIDIA Auto-Ontology gives agents reusable business context through an ontology, and its Wide World Importers example answers a revenue question by returning $588.80 plus the matching SQL query."
   },
   "en2|reason|9ae139fa86f54dc975b6e8b7a0297407bccca615": {
     "at": "2026-12-16T05:01:28.865751Z",
@@ -12603,6 +12691,10 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Factory CEO MatanSF argues every piece of software will need continuous rewriting, covering AI versus encryption, migration urgency, an open-source fix shipped in 24 hours, and why agents excel at needle-in-a-haystack searches."
   },
+  "en2|reason|a294368821df992dae9004833369a7fdec33a874": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Commerce Secretary Howard Lutnick told senators he knows of no way Nvidia CEO Jensen Huang put national security at risk, prompting one Senator to reply, \"You realize how crazy this is."
+  },
   "en2|reason|a3088062c7dc221aede2b3e88d3bcdb4cc6e02d9": {
     "at": "2026-12-01T17:27:01.809577Z",
     "text": "OpenAI is struggling to close its $20 billion funding round after Anthropic’s $100 billion IPO, with target valuation cut from $1.4 trillion to $1.25 trillion and quarterly losses of $13.5 billion versus Anthropic’s $567 million."
@@ -12710,6 +12802,10 @@
   "en2|reason|a629178e8fa71760e90f50c96e09b5521a997810": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Nvidia Research's Nanolize uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality, separating the coding agent from the test-designing one via a firewall so the AI can't game its own tests."
+  },
+  "en2|reason|a63ae39fe6cda90fd1edf59a30e6a09440ddf2e0": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "GitHub's new pull request Overview page lets write-access users rerun failed GitHub Actions checks without opening the details page and dismiss reviews with a reason in the Comments card, now in public preview for Free, Team and Enterprise."
   },
   "en2|reason|a640acec9c48c6e34f7b58b4f7f7518bbf74bdd6": {
     "at": "2026-12-09T12:52:40.569779Z",
@@ -13571,6 +13667,10 @@
     "at": "2026-12-16T05:01:28.865751Z",
     "text": "GitHub Enterprise Cloud's data residency is now generally available in India and Brazil, letting customers specify where code and repository data are stored, though some data may still be processed outside the region."
   },
+  "en2|reason|bff69ea18f7de697b0b2338b860bcfd940413eda": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "openai/codex tagged rust-v0.180.0-alpha.3 for its terminal-based coding agent, though the GitHub release page repeatedly shows loading errors, leaving nothing readable beyond the version number and no changelog, fixes or feature details."
+  },
   "en2|reason|bffdcd45aed73f11df411c2107123db1b599ff80": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Nvidia's latest 10-Q is packed with risk warnings and admissions spanning export compliance, China sales and neocloud troubles, cataloguing the business problems investors should watch."
@@ -13594,6 +13694,10 @@
   "en2|reason|c0c237dbd0dfa227a521039fb7fff422e628cf06": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "At a closed-door hearing, Jensen Huang said Nvidia will stop selling advanced AI systems outright, starting with Vera Rubin: regional cloud providers get full systems while Nvidia retains ownership until retirement, tracking location and users."
+  },
+  "en2|reason|c0e1a064fee87ec58d9ff9563d7cb8dcae9db1ca": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Lutnick says he will require chipmakers to add software to export-controlled chips and GPUs so they become unusable if they land in banned locations."
   },
   "en2|reason|c103643ea370ace4257fab8e453c482872d8ab83": {
     "at": "2026-12-17T15:08:59.953809Z",
@@ -13638,6 +13742,10 @@
   "en2|reason|c1f4d4d956ec0ff3dff5c5c786fab9d15e6cba61": {
     "at": "2026-12-01T07:44:41.209575Z",
     "text": "Apple's amended complaint in San Jose federal court accuses OpenAI, its io Products hardware division and two former employees of misappropriating at least 481 trade secrets, including Tang Tan's alleged pre-departure MacBook cloning before OpenAI's roughly $6.5 billion io acquisition."
+  },
+  "en2|reason|c1f99135db9864c10266a012d792652a87fa1069": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Perplexity has launched Perplexity for Engineering, a coding agent that operates across local, remote and cloud environments and lets users switch AI models mid-task."
   },
   "en2|reason|c258b9fd0fea4ca62ad101c0b56a681e1ce5e422": {
     "at": "2026-12-16T05:01:28.865751Z",
@@ -14327,6 +14435,10 @@
     "at": "2026-12-14T07:03:00.979015Z",
     "text": "Critical infrastructure has long run on aging software because modernization was economically infeasible, and the piece covers how AI is changing software economics to enable \"self-healing\" software and tilt the balance toward cyber defenders."
   },
+  "en2|reason|d50b40325df7e731dd9607d596069ede8efd162b": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Mistral’s new open-weight 5 Nano and 5 Flash models target simple high-volume queries and complex reasoning respectively, with the French lab claiming lower running costs than Chinese rivals and pitching security concerns as an edge."
+  },
   "en2|reason|d5110de47291bc50b38751f6b3eeefa883d60e88": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Amazon Bedrock AgentCore Identity is a new identity and access management service for AI agents, built on four core components—agent identity directory, agent authorizer, resource credential provider and resource token vault—that give agents fine-grained, auditable access to AWS resources and third-party tools such as GitHub, Salesforce and Slack."
@@ -14931,6 +15043,10 @@
     "at": "2026-12-04T23:56:10.001369Z",
     "text": "IBM open-sourced CoFrNets, continued-fraction-based network layers it says match standard language-model layers with 30% to 50% fewer parameters and now train image generators, though results come only from self-tests on small models such as GPT-2."
   },
+  "en2|reason|e784b428c763f898380e61a4bce6e94e8e9407b1": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "The openai/codex release page for 0.180.0-alpha.3 confirms only the version number and its description as a terminal-run coding agent, since repeated \"error while loading\" blocks leave the actual changes unreadable."
+  },
   "en2|reason|e7bcfef5a3957de0e2e01b1dc1227a3518fd4f17": {
     "at": "2026-11-29T14:15:18.914252Z",
     "text": "Danielle Kelly, a 42-year-old single mother with ADHD, bars her 11-year-old son from using AI independently while she uses ChatGPT to design parent-child reading questions and vocabulary activities, organize appointment lists, and manage Gmail."
@@ -14975,6 +15091,10 @@
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "AI is homogenizing everyone into sameness, eroding how people express individuality and taste, and asks what better way exists to showcase personal difference and aesthetic preference."
   },
+  "en2|reason|e8c702c1e8e0e992ce21f05c2c3ebcb75deb346a": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Elon Musk’s Davos claim of AI smarter than any human by next year, four giants’ $725 billion capex this year (up 77%), and Anthropic’s CEO telling TIME major AI firms could merge expose the business-model anxiety behind superintelligence hype."
+  },
   "en2|reason|e8f25fa74ff86b9e7d9d8680cc8ee35b87cf5733": {
     "at": "2026-11-30T09:55:26.538367Z",
     "text": "fastn launched on Product Hunt with AI agents that automatically build integrations customers can customize, and is categorized under AI workflow automation."
@@ -15002,6 +15122,10 @@
   "en2|reason|e9bdf26f87946f7fd47f4964c66e8686c60bba3f": {
     "at": "2026-11-30T09:55:26.538367Z",
     "text": "Volcano Engine's Seed Audio 1.5, launched November 30, adds video references for the first time, extends single generation from about 2 to 6 minutes, supports up to 6 voice references and 30-plus-language one-click dubbing that preserves original timbre, breathing and laughter."
+  },
+  "en2|reason|e9c8c5e998273ab1b0e942b6ebe7a5b2e874e658": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Mercor's CEO acknowledged that customers paused projects following a security incident and addressed allegations about the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
   },
   "en2|reason|e9d8d5806915ff34dcfeb762a2ab2f564ebfa9a8": {
     "at": "2026-11-30T16:55:29.685471Z",
@@ -15587,6 +15711,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "U.S. Attorney General Todd Blanche used multiple Sunday news show appearances to defend Nvidia, stating publicly that he does not believe the chipmaker committed any crimes."
   },
+  "en2|reason|fa9083f8323343269d3c39244d9ea7962acdc872": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "Google DeepMind launched Gemini Live Duplex 1, its first full-duplex model that sees, listens and speaks continuously and scored 90.9 to top a voice leaderboard, alongside Gemini Live 1, a 70+ language, 2,000+ voice model now in Google's mobile app."
+  },
   "en2|reason|fab1925db2c993675fedca81820c779fb19c1f59": {
     "at": "2026-12-17T07:21:39.484733Z",
     "text": "Replit’s roughly $110 million acquisition of Cline brings an Apache 2.0 VS Code AI coding agent with about 6.25 million installs, over 100,000 daily active developers and a 17-person team, or about $6.5 million per person."
@@ -15738,6 +15866,10 @@
   "en2|reason|fedd2f1a9e9f953f78d00f5a26efa3f822b77041": {
     "at": "2026-12-06T10:20:30.742489Z",
     "text": "Opening \"Local LLM Self-Hosting Kit 2026\" currently returns only a security verification page that demands a CAPTCHA and confirmation of authorization, so no actual content or self-hosting guidance has loaded yet."
+  },
+  "en2|reason|ff033303fd7be2c56a95c44e662f91ac761e3ccf": {
+    "at": "2026-12-17T21:59:05.240335Z",
+    "text": "openai/codex 0.179.0-alpha.5.1 is a terminal-run coding agent release whose GitHub page repeatedly fails to load, leaving only the version number and project positioning confirmed."
   },
   "en2|reason|ff07d91aad7455b89575e7b0f5d2f201badc92b4": {
     "at": "2026-12-05T23:16:12.992806Z",

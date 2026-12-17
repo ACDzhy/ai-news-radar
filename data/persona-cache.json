@@ -4674,6 +4674,24 @@
       "review": "官方博客给了模型与数字，但是否开源权重、有无论文与第三方复现，博客本身说了不算。",
       "title_hash": "d80707f3",
       "scored_at": "2026-12-17T19:24:31.266535Z"
+    },
+    "story_d02eeb275abe|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "跑 Molmo 3 的可以直接拿到分割和指向输出，vLLM 侧改动已合，不做多模态的略过。",
+      "title_hash": "ea110355",
+      "scored_at": "2026-12-17T22:14:20.942463Z"
+    },
+    "story_f2227a9044d3|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "接了 GitHub MCP 的 agent 可直接拉代码质量发现项，自动化修 lint 有现成接口。",
+      "title_hash": "e5c9bc10",
+      "scored_at": "2026-12-17T22:14:21.890864Z"
+    },
+    "story_c8477fc54656|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "PR 页能直接重跑 CI、管理评审，省掉来回跳 tab，团队今天就能试。",
+      "title_hash": "92224053",
+      "scored_at": "2026-12-17T22:14:22.722982Z"
     }
   }
 }
