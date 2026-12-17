@@ -5,21 +5,21 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:00:08 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:20:44 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<description>Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup. (Hugging Face Blog)</description>
+<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<description>Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
 <title>Customize GitHub Copilot in the cloud with dotfiles</title>
 <link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
-<description>Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud. (GitHub Changelog)</description>
+<description>Customize GitHub Copilot in the cloud with dotfiles (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
@@ -27,7 +27,7 @@
 <title>Global post-election report</title>
 <link>https://openai.com/index/global-post-election-report</link>
 <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
-<description>OpenAI's 2026 global election report says ChatGPT added about 1 billion weekly active users since voters went to the polls two years ago, with search improving voting and registration accuracy as OpenAI curbs AI misuse and protects election systems. (OpenAI News)</description>
+<description>Global post-election report (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
@@ -35,79 +35,95 @@
 <title>Introducing EmbeddingGemma for Biomedicine</title>
 <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</guid>
-<description>EmbeddingGemma for Biomedicine is an open embedding model unifying medical imaging, clinical text and single-cell data, leading 32 of 33 benchmarks while supporting 768-to-256-dimension truncation that cuts storage up to 3x. (Google AI Blog)</description>
+<description>Introducing EmbeddingGemma for Biomedicine (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
+<title>Rerun checks and manage reviews from pull request Overview</title>
+<link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</guid>
+<description>Rerun checks and manage reviews from pull request Overview (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
 <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
 <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app</link>
 <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app</guid>
-<description>Google Finance launched globally on iOS on Dec. 17, 2026, after Android earlier this year, adding real-time portfolio tracking and instant AI insights. (Google AI Blog)</description>
+<description>Try the new Google Finance app on iOS for real-time market data and instant insights. (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Secret risk assessments now show enterprise public leaks</title>
-<link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
-<description>GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions. (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
-</item>
-<item>
-<title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
-<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
-<description>Google's Gemini Live 1 and Gemini Live Duplex 1 enable simultaneous seeing, listening and speaking, with Duplex 1 debuting atop the Artificial Analysis Speech-to-Speech Index, Live 1 rising to third and cached input tokens discounted 95%. (Google DeepMind)</description>
-<category>Official update</category>
-<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-</item>
-<item>
-<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-<description>A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK. (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>PerfectTed is making AI everyone’s advantage</title>
 <link>https://openai.com/business/customer-stories/perfectted</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
-<description>PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch. (OpenAI News)</description>
+<description>PerfectTed is making AI everyone’s advantage (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Code Quality checks billing before you enable it</title>
-<link>https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</guid>
-<description>GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public. (GitHub Changelog)</description>
+<title>Secret risk assessments now show enterprise public leaks</title>
+<link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
+<description>Secret risk assessments now show enterprise public leaks (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
 <title>What artists taught us about creative tools in 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</guid>
-<description>Liz Garbus and Darren Aronofsky's short Love, Rendered used Google DeepMind image restoration, pose control and video-to-video tools to rebuild Burt and Ethelle Shatz's meeting 70 years ago frame by frame, anchoring four 2026 lessons from Veo. (Google AI Blog)</description>
+<description>What artists taught us about creative tools in 2026 (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+<description>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
+<link>https://www.aibase.com/news/32963</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
+<description>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Thu, 17 Dec 2026 11:40:44 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Code Quality checks billing before you enable it</title>
+<link>https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</guid>
+<description>GitHub Code Quality checks billing before you enable it (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
 </item>
 <item>
 <title>SmolSwarm: learning to collaborate through self-distillation</title>
 <link>https://huggingface.co/blog/smolswarm</link>
 <guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-<description>SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens. (Hugging Face Blog)</description>
+<description>SmolSwarm: learning to collaborate through self-distillation (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic launches "Sign in with Claude": log in to third-party apps with your Claude account, with 22 plugins supported at launch</title>
-<link>https://www.aibase.com/news/32963</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
-<description>Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization. (AIbase)</description>
+<title>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标</title>
+<link>https://www.aibase.com/news/32964</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
+<description>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 17 Dec 2026 11:40:44 +0000</pubDate>
 </item>
@@ -115,55 +131,39 @@
 <title>GitHub Copilot is now generally available in Xcode</title>
 <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
-<description>GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits. (GitHub Changelog)</description>
+<description>GitHub Copilot is now generally available in Xcode (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
 </item>
 <item>
-<title>HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early</title>
-<link>https://www.aibase.com/news/32964</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
-<description>HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second. (AIbase)</description>
+<title>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户</title>
+<link>https://www.aibase.com/news/32962</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32962</guid>
+<description>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 17 Dec 2026 11:40:44 +0000</pubDate>
 </item>
 <item>
-<title>Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.</title>
-<link>https://www.aibase.com/news/32962</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32962</guid>
-<description>Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&amp;A accuracy and 30.4% lower end-to-end latency. (AIbase)</description>
+<title>HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深</title>
+<link>https://www.aibase.com/news/32958</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32958</guid>
+<description>HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 11:40:44 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 07:21:39 +0000</pubDate>
 </item>
 <item>
 <title>GitHub CLI: Expiring tokens by default for new sign-ins</title>
 <link>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</guid>
-<description>GitHub CLI 2.108 now requests short-lived OAuth access tokens by default when signing in through gh auth login's browser device flow, refreshing them automatically while leaving existing credentials unchanged until users sign out and back in. (GitHub Changelog)</description>
+<description>GitHub CLI: Expiring tokens by default for new sign-ins (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Wed, 16 Dec 2026 21:58:26 +0000</pubDate>
 </item>
 <item>
-<title>HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth</title>
-<link>https://www.aibase.com/news/32958</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32958</guid>
-<description>Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail. (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 07:21:39 +0000</pubDate>
-</item>
-<item>
-<title>Enterprise teams now support up to 15,000 members</title>
-<link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</guid>
-<description>GitHub Enterprise Cloud's enterprise team default member limit has tripled from 5,000 to 15,000, letting admins manage access and assign GitHub Copilot seats to larger groups without splitting them, with each team still linking up to 1,000 organizations. (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
-</item>
-<item>
-<title>Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks</title>
+<title>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶</title>
 <link>https://www.aibase.com/news/32959</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32959</guid>
-<description>Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release. (AIbase)</description>
+<description>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 17 Dec 2026 07:21:39 +0000</pubDate>
 </item>
