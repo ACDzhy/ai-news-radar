@@ -78,34 +78,13 @@
         htmlUrl="https://simonwillison.net/"
       />
     </outline>
-    <outline text="ACD Local Stack Releases">
+    <outline text="Core Ecosystem Releases">
       <outline
         text="ComfyUI Releases"
         title="ComfyUI Releases"
         type="rss"
         xmlUrl="https://github.com/Comfy-Org/ComfyUI/releases.atom"
         htmlUrl="https://github.com/Comfy-Org/ComfyUI/releases"
-      />
-      <outline
-        text="ComfyUI Frontend Releases"
-        title="ComfyUI Frontend Releases"
-        type="rss"
-        xmlUrl="https://github.com/Comfy-Org/ComfyUI_frontend/releases.atom"
-        htmlUrl="https://github.com/Comfy-Org/ComfyUI_frontend/releases"
-      />
-      <outline
-        text="Basalt LLM Engine Releases"
-        title="Basalt LLM Engine Releases"
-        type="rss"
-        xmlUrl="https://github.com/jesdga95/basalt/releases.atom"
-        htmlUrl="https://github.com/jesdga95/basalt/releases"
-      />
-      <outline
-        text="vLLM Releases"
-        title="vLLM Releases"
-        type="rss"
-        xmlUrl="https://github.com/vllm-project/vllm/releases.atom"
-        htmlUrl="https://github.com/vllm-project/vllm/releases"
       />
       <outline
         text="OpenAI Codex Releases"
@@ -120,27 +99,6 @@
         type="rss"
         xmlUrl="https://github.com/google-gemini/gemini-cli/releases.atom"
         htmlUrl="https://github.com/google-gemini/gemini-cli/releases"
-      />
-      <outline
-        text="ComfyUI KJNodes Updates"
-        title="ComfyUI KJNodes Updates"
-        type="rss"
-        xmlUrl="https://github.com/kijai/ComfyUI-KJNodes/commits/main.atom"
-        htmlUrl="https://github.com/kijai/ComfyUI-KJNodes"
-      />
-      <outline
-        text="ComfyUI VideoHelperSuite Updates"
-        title="ComfyUI VideoHelperSuite Updates"
-        type="rss"
-        xmlUrl="https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/commits/main.atom"
-        htmlUrl="https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
-      />
-      <outline
-        text="Electron Releases"
-        title="Electron Releases"
-        type="rss"
-        xmlUrl="https://github.com/electron/electron/releases.atom"
-        htmlUrl="https://github.com/electron/electron/releases"
       />
     </outline>
   </body>
